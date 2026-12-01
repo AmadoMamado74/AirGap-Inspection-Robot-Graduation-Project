@@ -1,0 +1,6 @@
+% Model,Mechanism Study v2.mph
+% Version,COMSOL 6.4.0.429
+% Date,"Nov 22 2026, 22:21"
+% Table,Table 1 - Global Evaluation 1
+% "Total electromagnetic force, object T1, component y (N)","Total electromagnetic force, object T2, component y (N)","Total electromagnetic force, object T1, component z (N)","Total electromagnetic force, object T2, component z (N)","Total electromagnetic force, object T1, component y (N)","Total electromagnetic force, object T2, component y (N)","Total electromagnetic force, object T1, component z (N)","Total electromagnetic force, object T2, component z (N)","Total electromagnetic force, object T1, component x (N)","Total electromagnetic force, object T2, component x (N)"
+59.375725581924286,59.79806621079727,-5.500386652158673E-4,3.1751537803732826E-4,59.375725581924286,59.79806621079727,-5.500386652158673E-4,3.1751537803732826E-4,2.770104453244219,-1.9422742682030032
